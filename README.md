@@ -21,6 +21,9 @@ Ubuntu / Debian:
 Fedora / Red Hat / CentOS:
 `sudo dnf install alsa-lib-devel`
 
+SLES / openSUSE:
+`sudo zypper install alsa-devel`
+
 All:
 ```
 cd portmidi  # start in the top-level portmidi directory

@@ -955,7 +955,9 @@ PMEXPORT PmError Pm_OpenInput(PortMidiStream** stream,
     *stream = NULL;  /* invariant: *stream == midi */
     
     /* arg checking */
-    if (!pm_descriptors[inputDevice].pub.input) 
+    if (inputDevice < 0 || inputDevice >= pm_descriptor_len)
+        err = pmInvalidDeviceId;
+    else if (!pm_descriptors[inputDevice].pub.input) 
         err =  pmInvalidDeviceId;
     else if (pm_descriptors[inputDevice].pub.opened)
         err =  pmInvalidDeviceId;

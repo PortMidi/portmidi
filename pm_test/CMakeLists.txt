@@ -36,6 +36,7 @@ add_test(qtest)
 add_test(fast)
 add_test(fastrcv)
 add_test(pmlist)
+add_test(invaliddevice)
 if(WIN32)
 # windows does not implement Pm_CreateVirtualInput or Pm_CreateVirtualOutput
 else(WIN32)
